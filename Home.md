@@ -13,10 +13,12 @@ The core engine that enables massive parallelism and deterministic state transit
 
 [Part II: The Cognitive and Neuro-Symbolic Core](https://www.google.com/search?q=./EchoSphere-Wiki-Cognitive-Core)
 
-The "mind" of the vCPU, defining how it represents information, coordinates its internal modules, and learns from experience.n
+The "mind" of the vCPU, defining how it represents information, coordinates its internal modules, and learns from experience.
 
+[Part III: Adaptive Learning and Formal Verification](https://www.google.com/search?q=./EchoSphere-Wiki-Learning-Verification)
 
+The systems that allow the vCPU to learn and adapt while ensuring it remains reliable and operates within safe, predictable bounds.
 
-[Part III: Adaptive Learning and Formal Verification](./EchoSphere-Wiki-Learning
+[Part IV: Physical Infrastructure and Software Engineering](https://www.google.com/search?q=./EchoSphere-Wiki-Infrastructure-Software)
 
-ol
+The underlying hardware architecture and the software design principles that ensure the system is efficient, maintainable, and scalable.
